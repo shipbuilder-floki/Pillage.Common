@@ -4,9 +4,9 @@
     "net10.0-windows7.0": {
       "ECommons": {
         "type": "Direct",
-        "requested": "[3.1.0.32, )",
-        "resolved": "3.1.0.32",
-        "contentHash": "WHZHq8X86LfRKUSj5DAm/TswY4NFMKYF+96OXg7cv8hDgolAFPNavOpxzSTTuTbNFRLQfPMRxobIekcvYygnqA=="
+        "requested": "[3.2.1.15, )",
+        "resolved": "3.2.1.15",
+        "contentHash": "2BowPSMoVC1v8E/jivCnbqbDLaNMN2uy2lih/hrEIANoh2B7PfydUb7zT/EOl86fEK6Hw88k1Vzvmoe/cHb3EA=="
       }
     }
   }
